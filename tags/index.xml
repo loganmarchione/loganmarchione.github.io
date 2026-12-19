@@ -456,7 +456,7 @@
 &lt;p&gt;I&amp;rsquo;ve posted this answer to Reddit multiple times before, but this post will have more detail.&lt;/p&gt;
 &lt;h1 id=&#34;static-site&#34;&gt;Static site&lt;/h1&gt;
 &lt;p&gt;Build a static site. &lt;em&gt;That&amp;rsquo;s the answer&lt;/em&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&#34;meme&#34; decoding=&#34;async&#34; loading=&#34;lazy&#34; src=&#34;https://loganmarchione.github.io/assets/memes/do_it_palpatine.gif&#34;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;meme&#34; loading=&#34;lazy&#34; src=&#34;https://loganmarchione.github.io/assets/memes/do_it_palpatine.gif&#34;&gt;&lt;/p&gt;
 &lt;h2 id=&#34;why&#34;&gt;Why&lt;/h2&gt;
 &lt;p&gt;A static site is a great beginner project because:&lt;/p&gt;</description>
     </item>
@@ -978,7 +978,7 @@
       <guid>https://loganmarchione.github.io/2020/10/securing-postgres-connections-using-lets-encrypt-certificates/</guid>
       <description>&lt;h1 id=&#34;introduction&#34;&gt;Introduction&lt;/h1&gt;
 &lt;p&gt;I&amp;rsquo;m on a quest to SSL all the things on my local network. I work in IT security, and am more than paranoid when it comes to my homelab (shout-out to &lt;a href=&#34;https://www.reddit.com/r/homelab/&#34;&gt;r/homelab&lt;/a&gt; and &lt;a href=&#34;https://www.reddit.com/r/selfhosted/&#34;&gt;r/selfhosted&lt;/a&gt;).&lt;/p&gt;
-&lt;p&gt;&lt;img alt=&#34;meme&#34; decoding=&#34;async&#34; loading=&#34;lazy&#34; src=&#34;https://loganmarchione.github.io/assets/memes/ssl_all_the_things.jpg&#34;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;meme&#34; loading=&#34;lazy&#34; src=&#34;https://loganmarchione.github.io/assets/memes/ssl_all_the_things.jpg&#34;&gt;&lt;/p&gt;
 &lt;p&gt;For my web applications, everything is accessed through a &lt;a href=&#34;https://docs.nginx.com/nginx/admin-guide/web-server/reverse-proxy/&#34;&gt;Nginx reverse proxy&lt;/a&gt; that uses &lt;a href=&#34;https://letsencrypt.org/&#34;&gt;Let&amp;rsquo;s Encrypt&lt;/a&gt; wildcard certificates (using the &lt;a href=&#34;https://letsencrypt.org/docs/challenge-types/#dns-01-challenge&#34;&gt;DNS challenge&lt;/a&gt;) for encryption. It provides a single choke-point for all my traffic, all using one wildcard certificate, and all my clients accept it with the green lock.&lt;/p&gt;</description>
     </item>
     
@@ -1174,7 +1174,7 @@
       <pubDate>Fri, 01 Mar 2019 00:00:00 +0000</pubDate>
       <guid>https://loganmarchione.github.io/2019/03/why-i-write-my-resume-in-latex/</guid>
       <description>&lt;h1 id=&#34;tldr&#34;&gt;TL;DR&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://loganmarchione.github.io/2019/03/why-i-write-my-resume-in-latex/#advantages-of-a-latex-resume&#34;&gt;Skip to the bottom&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;#advantages-of-a-latex-resume&#34;&gt;Skip to the bottom&lt;/a&gt;.&lt;/p&gt;
 &lt;h1 id=&#34;introduction&#34;&gt;Introduction&lt;/h1&gt;
 &lt;p&gt;I receive a lot of email questions about &lt;a href=&#34;https://loganmarchione.com/resume/&#34;&gt;my resume&lt;/a&gt;, specifically asking why I use LaTeX, and also asking for the source (which is at the very bottom). I thought I&amp;rsquo;d take a few minutes to discuss why I use LaTeX.&lt;/p&gt;
 &lt;p&gt;For the past 10 years, I&amp;rsquo;ve been writing my resume in Microsoft Word. Over time, it had become a burden to update. More often than not, I ended up fighting with the formatting, instead of focusing on the content. The slightest change to a column, graphic, or font would completely alter the formatting of the entire document. With this frustration in mind, I set out to find a new way to write my resume.&lt;/p&gt;</description>
