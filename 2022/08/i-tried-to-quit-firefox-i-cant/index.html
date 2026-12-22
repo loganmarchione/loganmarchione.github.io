@@ -14,7 +14,7 @@ I have a confession: I tried really hard to quit Firefox, but I can&rsquo;t.
 I&rsquo;ve been using Firefox since the single-digit release days, and I&rsquo;ve been publishing my Firefox config for five years now. In a recent experiment, I used Brave Browser exclusively for three months, but ended up moving back to Firefox. Here are my thoughts (i.e., a rant) on why I moved, why I moved back, and why I might not be done moving.">
 <meta name="author" content="Logan Marchione">
 <link rel="canonical" href="https://loganmarchione.github.io/2022/08/i-tried-to-quit-firefox-i-cant/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.4f2fb3358289d404cefa6990008b81c8bcdc4734567188c414653f7713486513.css" integrity="sha256-Ty&#43;zNYKJ1ATO&#43;mmQAIuByLzcRzRWcYjEFGU/dxNIZRM=" rel="preload stylesheet" as="style">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.75f649c9aa40f54150448b13327b98e03b7e4c5cdf5a7ad4a570f185be19bc9d.css" integrity="sha256-dfZJyapA9UFQRIsTMnuY4Dt&#43;TFzfWnrUpXDxhb4ZvJ0=" rel="preload stylesheet" as="style">
 <link rel="icon" href="https://loganmarchione.github.io/assets/favicon/favicon.svg">
 <link rel="icon" type="image/png" sizes="16x16" href="https://loganmarchione.github.io/assets/favicon/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="https://loganmarchione.github.io/assets/favicon/favicon.svg">
@@ -211,7 +211,7 @@ I’ve been using Firefox since the single-digit release days, and I’ve been p
 </div>
   </header> 
 <figure class="entry-cover">
-        <img loading="eager" src="https://loganmarchione.github.io/assets/featured/featured_firefox.svg" alt="featured image">
+        <img loading="eager" fetchpriority="high" decoding="async" src="https://loganmarchione.github.io/assets/featured/featured_firefox.svg" alt="featured image">
         
 </figure><details class="toc" >
     <summary accesskey="c" title="(Alt + C)">
@@ -268,7 +268,7 @@ I’ve been using Firefox since the single-digit release days, and I’ve been p
 <h2 id="chromes-dominance">Chrome&rsquo;s dominance<a hidden class="anchor" aria-hidden="true" href="#chromes-dominance">#</a></h2>
 <p>In September 2008, Google <a href="https://googleblog.blogspot.com/2008/09/fresh-take-on-browser.html">announced</a> Google Chrome, which exploded in popularity because:</p>
 <ul>
-<li>Web browsers were <em>slow</em> and Chrome was <em>fast</em>. Google was able to build Chrome completely from scratch (i.e., it had no technical debt like Microsoft&rsquo;s IE), but could borrow tech where needed (e.g., Apple&rsquo;s <a href="https://en.wikipedia.org/wiki/WebKit">WebKit</a> engine), and then create tech where needed (e.g., the super-fast <a href="https://en.wikipedia.org/wiki/V8_(JavaScript_engine)">V8 Javascript engine</a>).</li>
+<li>Web browsers were <em>slow</em> and Chrome was <em>fast</em>. Google was able to build Chrome completely from scratch (i.e., it had no technical debt like Microsoft&rsquo;s IE), but could borrow tech where needed (e.g., Apple&rsquo;s <a href="https://en.wikipedia.org/wiki/WebKit">WebKit</a> engine), and then create tech where needed (e.g., the super-fast <a href="https://en.wikipedia.org/wiki/V8_%28JavaScript_engine%29">V8 Javascript engine</a>).</li>
 <li>Chrome adhered to web standards (something IE was not known for).</li>
 <li>Tab sandboxing improved security, but also meant one tab crashing wouldn&rsquo;t kill the entire browser. This also allowed each tab to run in a separate process, which made better use of multi-core CPUs.</li>
 <li>Google open-sourced <a href="https://www.chromium.org/Home/">Chromium</a> (Google Chrome&rsquo;s base).</li>
@@ -283,7 +283,7 @@ I’ve been using Firefox since the single-digit release days, and I’ve been p
 <p>Most users can&rsquo;t or won&rsquo;t switch away from anything provided by default.</p>
 <h2 id="mozilla-foundation-vs-corporation">Mozilla Foundation vs Corporation<a hidden class="anchor" aria-hidden="true" href="#mozilla-foundation-vs-corporation">#</a></h2>
 <p>Before we go on, it&rsquo;s important to understand how Mozilla is structured and how they make money. I&rsquo;ve tried to visualize this in an image below (probably best to open it in a <a href="/2022/08/i-tried-to-quit-firefox-i-cant/20220802_002.svg">new tab</a>), but will spell out some key details here.</p>
-<p><img alt="mozilla foundation structure" loading="lazy" src="/2022/08/i-tried-to-quit-firefox-i-cant/20220802_002.svg"></p>
+<p><img alt="mozilla foundation structure" decoding="async" loading="lazy" src="/2022/08/i-tried-to-quit-firefox-i-cant/20220802_002.svg"></p>
 <p>&ldquo;Mozilla&rdquo; is an ambiguous term. The Mozilla Foundation, which is a 501(c)(3) non-profit, owns three for-profit companies:</p>
 <ul>
 <li>Mozilla Corporation (they make Firefox)</li>
@@ -299,7 +299,7 @@ I’ve been using Firefox since the single-digit release days, and I’ve been p
 <p>Mozilla has mismanaged their money and Firefox&rsquo;s development for the better part of a decade. They are clearly struggling to figure out how to make non-Google money, what to do with their current money, and where Firefox fits in.</p>
 <ul>
 <li>Since 2008, Firefox&rsquo;s market share has fallen 85%, but CEO Mitchell Baker&rsquo;s pay rose over 400% in the same time period (when asked directly, she said it would be a <a href="https://twitter.com/lizardlucas42/status/1293232090985705478">financial burden to lower it</a>). I <em>highly</em> recommend reading <a href="https://calpaterson.com/mozilla.html">Cal Paterson&rsquo;s excellent post</a> about the topic (image below from Cal&rsquo;s site).
-<img alt="mozilla ceo pay" loading="lazy" src="/2022/08/i-tried-to-quit-firefox-i-cant/20220802_004.svg"></li>
+<img alt="mozilla ceo pay" decoding="async" loading="lazy" src="/2022/08/i-tried-to-quit-firefox-i-cant/20220802_004.svg"></li>
 <li>In 2017, <a href="https://blog.mozilla.org/en/mozilla/news/mozilla-acquires-pocket/">Mozilla Corporation spent an unknown amount of money on Pocket</a>, the read-it-later app.</li>
 <li>In 2020, in an effort to diversify revenue sources, Mozilla Corporation launched Mozilla VPN, which is a rebranded service of Mullvad VPN.</li>
 <li>In the meantime, Mozilla Corporation <a href="https://arstechnica.com/gadgets/2020/01/mozilla-lays-off-70-people-as-non-search-revenue-fails-to-materialize/">laid off 70 employees in January 2020</a>, then <a href="https://arstechnica.com/information-technology/2020/08/firefox-maker-mozilla-lays-off-250-workers-says-covid-19-lowered-revenue/">another 250 in August 2020</a>.</li>
@@ -319,7 +319,7 @@ I’ve been using Firefox since the single-digit release days, and I’ve been p
 </ul>
 <p>By having a huge market share, Google (who controls Blink) could create a Blink-based browser monoculture. In fact, right now, many developers don&rsquo;t even test their websites and applications in anything other than Chrome. By using Firefox, I&rsquo;m hoping that I&rsquo;m helping to diversify browser engines and show that choice (and adherence to standards) is important.</p>
 <h2 id="browsers-based-on-other-browsers">Browsers based on other browsers<a hidden class="anchor" aria-hidden="true" href="#browsers-based-on-other-browsers">#</a></h2>
-<p>As I mentioned, many browsers are <a href="https://en.wikipedia.org/wiki/Chromium_(web_browser)#Browsers_based_on_Chromium">based on Chromium</a>. This begs the question: Why aren&rsquo;t there many popular Firefox-based alternatives? I can see two reasons for this:</p>
+<p>As I mentioned, many browsers are <a href="https://en.wikipedia.org/wiki/Chromium_%28web_browser%29#Browsers_based_on_Chromium">based on Chromium</a>. This begs the question: Why aren&rsquo;t there many popular Firefox-based alternatives? I can see two reasons for this:</p>
 <ul>
 <li>Blink was designed to be modular and embeddable, whereas Gecko is practically bound to Firefox.</li>
 <li>Blink is very permissively licensed, whereas Gecko uses the less-permissive <a href="https://en.wikipedia.org/wiki/Mozilla_Public_License">Mozilla Public License</a>.</li>
